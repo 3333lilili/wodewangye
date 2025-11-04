@@ -1,0 +1,72 @@
+{
+  "id": "",
+  "name": "",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "20384624",
+      "name": "cherry",
+      "font_class": "cherry",
+      "unicode": "ecc0",
+      "unicode_decimal": 60608
+    },
+    {
+      "icon_id": "20384651",
+      "name": "pineapple",
+      "font_class": "pineapple",
+      "unicode": "ecc1",
+      "unicode_decimal": 60609
+    },
+    {
+      "icon_id": "20384657",
+      "name": "avocado",
+      "font_class": "avocado",
+      "unicode": "ecc7",
+      "unicode_decimal": 60615
+    },
+    {
+      "icon_id": "20384669",
+      "name": "kiwi fruit",
+      "font_class": "kiwifruit",
+      "unicode": "eccd",
+      "unicode_decimal": 60621
+    },
+    {
+      "icon_id": "20384671",
+      "name": "banana",
+      "font_class": "banana",
+      "unicode": "ecce",
+      "unicode_decimal": 60622
+    },
+    {
+      "icon_id": "20384673",
+      "name": "apple",
+      "font_class": "apple",
+      "unicode": "eccf",
+      "unicode_decimal": 60623
+    },
+    {
+      "icon_id": "20384674",
+      "name": "lemon",
+      "font_class": "lemon",
+      "unicode": "ecd0",
+      "unicode_decimal": 60624
+    },
+    {
+      "icon_id": "20384676",
+      "name": "pomegranate",
+      "font_class": "pomegranate",
+      "unicode": "ecd2",
+      "unicode_decimal": 60626
+    },
+    {
+      "icon_id": "20384683",
+      "name": "pear",
+      "font_class": "pear",
+      "unicode": "ecd5",
+      "unicode_decimal": 60629
+    }
+  ]
+}
